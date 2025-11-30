@@ -1,0 +1,27 @@
+{
+  "initialized": true,
+  "mode": "file-router",
+  "projectName": "syntactic",
+  "typescript": true,
+  "tailwind": true,
+  "git": true,
+  "addOnOptions": {
+    "drizzle": {
+      "database": "postgresql"
+    }
+  },
+  "packageManager": "pnpm",
+  "version": 1,
+  "framework": "react-cra",
+  "chosenAddOns": [
+    "neon",
+    "sentry",
+    "compiler",
+    "drizzle",
+    "form",
+    "shadcn",
+    "start",
+    "tanstack-query",
+    "biome"
+  ]
+}
